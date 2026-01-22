@@ -323,7 +323,7 @@ export function FriendsView() {
               {/* Manual Phone Entry */}
               <div>
                 <p className="text-sm text-muted-foreground mb-2">
-                  Enter a phone number to check if they are on Duet:
+                  Enter a phone number to check if they are on SwingIt:
                 </p>
                 <div className="flex gap-2">
                   <Input
@@ -407,7 +407,7 @@ export function FriendsView() {
             {importResults.length > 0 && (
               <div className="space-y-4">
                 <h3 className="text-sm font-medium text-primary">
-                  Found {importResults.length} contact{importResults.length !== 1 ? 's' : ''} on Duet
+                  Found {importResults.length} contact{importResults.length !== 1 ? 's' : ''} on SwingIt
                 </h3>
                 
                 {importResults.map((result, i) => (
@@ -460,7 +460,7 @@ export function FriendsView() {
 
             {importResults.length === 0 && !isImporting && (
               <p className="text-sm text-muted-foreground text-center py-4">
-                Import your contacts to find friends already on Duet
+                Import your contacts to find friends already on SwingIt
               </p>
             )}
           </Card>

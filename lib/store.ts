@@ -979,7 +979,7 @@ export const useAppStore = create<AppStore>()(
       },
     }),
     {
-      name: 'duet-storage',
+      name: 'swingit-storage',
       partialize: (state) => ({
         currentUser: state.currentUser,
         isAuthenticated: state.isAuthenticated,

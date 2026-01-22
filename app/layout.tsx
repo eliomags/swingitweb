@@ -15,7 +15,7 @@ const _inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Duet | Exclusive Couples Connection',
+  title: 'SwingIt | Exclusive Couples Connection',
   description: 'An elegant, members-only platform for sophisticated couples seeking meaningful connections.',
   generator: 'v0.app',
   icons: {

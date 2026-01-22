@@ -28,100 +28,135 @@ export function Logo({ className, size = 'md', showText = true }: LogoProps) {
         xmlns="http://www.w3.org/2000/svg"
         className="text-primary"
       >
-        {/* Elegant swing arc */}
+        {/* Elegant swing arc - curved top bar */}
         <path
-          d="M20 25 Q50 5 80 25"
+          d="M15 22 Q50 2 85 22"
           stroke="currentColor"
-          strokeWidth="2"
+          strokeWidth="2.5"
           strokeLinecap="round"
           fill="none"
         />
-        
+
         {/* Left swing rope */}
         <line
-          x1="32"
-          y1="20"
-          x2="35"
-          y2="55"
+          x1="30"
+          y1="16"
+          x2="34"
+          y2="52"
           stroke="currentColor"
           strokeWidth="1.5"
           strokeLinecap="round"
         />
-        
+
         {/* Right swing rope */}
         <line
-          x1="68"
-          y1="20"
-          x2="65"
-          y2="55"
+          x1="70"
+          y1="16"
+          x2="66"
+          y2="52"
           stroke="currentColor"
           strokeWidth="1.5"
           strokeLinecap="round"
         />
-        
+
         {/* Swing seat */}
         <line
-          x1="30"
-          y1="58"
-          x2="70"
-          y2="58"
+          x1="28"
+          y1="55"
+          x2="72"
+          y2="55"
+          stroke="currentColor"
+          strokeWidth="3"
+          strokeLinecap="round"
+        />
+
+        {/* Left figure - elegant minimalistic silhouette */}
+        <circle
+          cx="40"
+          cy="38"
+          r="6"
+          fill="currentColor"
+        />
+        <path
+          d="M40 44 L40 54"
           stroke="currentColor"
           strokeWidth="2.5"
           strokeLinecap="round"
         />
-        
-        {/* Left figure - simplified elegant silhouette */}
-        <ellipse
-          cx="40"
-          cy="42"
-          rx="6"
-          ry="7"
-          fill="currentColor"
-        />
+        {/* Left figure legs dangling */}
         <path
-          d="M40 49 L40 56"
+          d="M38 54 L36 66"
           stroke="currentColor"
           strokeWidth="2"
           strokeLinecap="round"
         />
-        
-        {/* Right figure - simplified elegant silhouette */}
-        <ellipse
+        <path
+          d="M42 54 L44 66"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+        />
+
+        {/* Right figure - elegant minimalistic silhouette */}
+        <circle
           cx="60"
-          cy="42"
-          rx="6"
-          ry="7"
+          cy="38"
+          r="6"
           fill="currentColor"
         />
         <path
-          d="M60 49 L60 56"
+          d="M60 44 L60 54"
+          stroke="currentColor"
+          strokeWidth="2.5"
+          strokeLinecap="round"
+        />
+        {/* Right figure legs dangling */}
+        <path
+          d="M58 54 L56 66"
           stroke="currentColor"
           strokeWidth="2"
           strokeLinecap="round"
         />
-        
-        {/* Connection heart between figures */}
         <path
-          d="M48 48 C48 45 50 44 50 46 C50 44 52 45 52 48 C52 50 50 52 50 52 C50 52 48 50 48 48"
-          fill="currentColor"
-          opacity="0.6"
+          d="M62 54 L64 66"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+        />
+
+        {/* Subtle connection - hands touching in the middle */}
+        <path
+          d="M44 48 Q50 46 56 48"
+          stroke="currentColor"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+          fill="none"
+          opacity="0.7"
         />
       </svg>
-      
+
       {showText && (
-        <span className={cn('font-serif font-light tracking-[0.2em] text-foreground', text)}>
-          DUET
+        <span className={cn('font-serif font-light tracking-[0.15em] text-foreground', text)}>
+          SWINGIT
         </span>
       )}
     </div>
   )
 }
 
-export function LogoMark({ className, size = 48 }: { className?: string; size?: number }) {
+export function LogoMark({ className, size = 'md' }: { className?: string; size?: 'sm' | 'md' | 'lg' | 'xl' | number }) {
+  const sizes = {
+    sm: 32,
+    md: 48,
+    lg: 64,
+    xl: 96,
+  }
+  const iconSize = typeof size === 'number' ? size : sizes[size]
+
   return (
     <svg
-      width={size}
-      height={size}
+      width={iconSize}
+      height={iconSize}
       viewBox="0 0 100 100"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
@@ -129,81 +164,106 @@ export function LogoMark({ className, size = 48 }: { className?: string; size?: 
     >
       {/* Elegant swing arc */}
       <path
-        d="M20 25 Q50 5 80 25"
+        d="M15 22 Q50 2 85 22"
         stroke="currentColor"
-        strokeWidth="2"
+        strokeWidth="2.5"
         strokeLinecap="round"
         fill="none"
       />
-      
+
       {/* Left swing rope */}
       <line
-        x1="32"
-        y1="20"
-        x2="35"
-        y2="55"
+        x1="30"
+        y1="16"
+        x2="34"
+        y2="52"
         stroke="currentColor"
         strokeWidth="1.5"
         strokeLinecap="round"
       />
-      
+
       {/* Right swing rope */}
       <line
-        x1="68"
-        y1="20"
-        x2="65"
-        y2="55"
+        x1="70"
+        y1="16"
+        x2="66"
+        y2="52"
         stroke="currentColor"
         strokeWidth="1.5"
         strokeLinecap="round"
       />
-      
+
       {/* Swing seat */}
       <line
-        x1="30"
-        y1="58"
-        x2="70"
-        y2="58"
+        x1="28"
+        y1="55"
+        x2="72"
+        y2="55"
+        stroke="currentColor"
+        strokeWidth="3"
+        strokeLinecap="round"
+      />
+
+      {/* Left figure */}
+      <circle
+        cx="40"
+        cy="38"
+        r="6"
+        fill="currentColor"
+      />
+      <path
+        d="M40 44 L40 54"
         stroke="currentColor"
         strokeWidth="2.5"
         strokeLinecap="round"
       />
-      
-      {/* Left figure */}
-      <ellipse
-        cx="40"
-        cy="42"
-        rx="6"
-        ry="7"
-        fill="currentColor"
-      />
       <path
-        d="M40 49 L40 56"
+        d="M38 54 L36 66"
         stroke="currentColor"
         strokeWidth="2"
         strokeLinecap="round"
       />
-      
+      <path
+        d="M42 54 L44 66"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+
       {/* Right figure */}
-      <ellipse
+      <circle
         cx="60"
-        cy="42"
-        rx="6"
-        ry="7"
+        cy="38"
+        r="6"
         fill="currentColor"
       />
       <path
-        d="M60 49 L60 56"
+        d="M60 44 L60 54"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+      />
+      <path
+        d="M58 54 L56 66"
         stroke="currentColor"
         strokeWidth="2"
         strokeLinecap="round"
       />
-      
-      {/* Heart */}
       <path
-        d="M48 48 C48 45 50 44 50 46 C50 44 52 45 52 48 C52 50 50 52 50 52 C50 52 48 50 48 48"
-        fill="currentColor"
-        opacity="0.6"
+        d="M62 54 L64 66"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+
+      {/* Hands touching */}
+      <path
+        d="M44 48 Q50 46 56 48"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        fill="none"
+        opacity="0.7"
       />
     </svg>
   )

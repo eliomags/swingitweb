@@ -258,6 +258,7 @@ export interface Resort {
   description: string
   images: string[]
   rating: number
+  reviewCount: number
   priceRange: string
   amenities: string[]
   features: string[]
@@ -265,6 +266,7 @@ export interface Resort {
   adultOnly: boolean
   lifestyleFriendly: boolean
   packages: ResortPackage[]
+  nearestAirport?: string
 }
 
 // ============================================

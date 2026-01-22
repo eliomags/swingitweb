@@ -711,7 +711,7 @@ export default function ArchitecturePage() {
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground mb-4">
-                  {databaseTables.length} tables designed for the Duet platform. Click a table to view its full schema.
+                  {databaseTables.length} tables designed for the SwingIt platform. Click a table to view its full schema.
                 </p>
                 
                 {/* Table List */}

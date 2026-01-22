@@ -102,7 +102,7 @@ const testimonials = [
     rating: 5,
   },
   {
-    quote: "Our trip to Desire with two other Duet couples was unforgettable. The group travel feature is a game-changer.",
+    quote: "Our trip to Desire with two other SwingIt couples was unforgettable. The group travel feature is a game-changer.",
     couple: "R & K",
     location: "San Diego, CA",
     rating: 5,
@@ -139,7 +139,7 @@ const resortHighlights = [
 const faqs = [
   {
     q: 'What happens to my $1,000 deposit?',
-    a: 'Your deposit goes into your Duet wallet. Use it for trip bookings through our platform. If you close your account, we refund the remaining balance minus any trip spending and transaction processing fees (approximately 6% total for deposit and refund processing).',
+    a: 'Your deposit goes into your SwingIt wallet. Use it for trip bookings through our platform. If you close your account, we refund the remaining balance minus any trip spending and transaction processing fees (approximately 6% total for deposit and refund processing).',
   },
   {
     q: 'How does the dual verification work?',
@@ -504,7 +504,7 @@ export default function LandingPage() {
             <a href="#" className="hover:text-foreground transition-colors">Terms</a>
           </div>
           <p className="text-sm text-muted-foreground">
-            2025 Duet. All rights reserved.
+            2025 SwingIt. All rights reserved.
           </p>
         </div>
       </footer>

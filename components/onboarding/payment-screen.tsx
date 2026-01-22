@@ -121,7 +121,7 @@ export function PaymentScreen() {
               Membership Deposit
             </h1>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              Your deposit goes directly into your Duet wallet and can be used for trips or refunded when you leave
+              Your deposit goes directly into your SwingIt wallet and can be used for trips or refunded when you leave
             </p>
           </div>
 
@@ -139,7 +139,7 @@ export function PaymentScreen() {
               <div className="mt-4 pt-4 border-t border-primary/20 space-y-2">
                 <div className="flex items-start gap-2 text-xs text-foreground/80">
                   <span className="w-5 h-5 rounded-full bg-primary/20 flex items-center justify-center text-primary shrink-0 mt-0.5">1</span>
-                  <span>Deposit goes into your personal Duet wallet</span>
+                  <span>Deposit goes into your personal SwingIt wallet</span>
                 </div>
                 <div className="flex items-start gap-2 text-xs text-foreground/80">
                   <span className="w-5 h-5 rounded-full bg-primary/20 flex items-center justify-center text-primary shrink-0 mt-0.5">2</span>

@@ -53,9 +53,9 @@ const userStories: Record<string, UserStory[]> = {
       title: "View Welcome Screen",
       asA: "new visitor",
       iWant: "to see an elegant welcome screen explaining the platform",
-      soThat: "I understand what Duet offers before signing up",
+      soThat: "I understand what SwingIt offers before signing up",
       acceptanceCriteria: [
-        "Display Duet logo and branding",
+        "Display SwingIt logo and branding",
         "Show $1,000 membership deposit amount clearly",
         "Explain the deposit is refundable",
         "Provide 'Begin Your Journey' CTA button",

@@ -312,7 +312,7 @@ export function ProfileView() {
 
         {/* Footer */}
         <p className="text-center text-xs text-muted-foreground pb-4">
-          Duet v1.0.0
+          SwingIt v1.0.0
         </p>
       </div>
 
